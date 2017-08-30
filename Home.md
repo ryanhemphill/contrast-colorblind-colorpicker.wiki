@@ -1,7 +1,9 @@
-<img src="https://image.ibb.co/fxScWk/default_state.jpg" alt="default_state" border="0" style="width: 25vw;
-    display: inline-block;">
-<img src="https://image.ibb.co/evxcWk/contrast_rangetoggled.jpg" alt="contrast_rangetoggled" border="0"  style="width: 25vw;
-    display: inline-block;">
-<img src="https://image.ibb.co/eHKD45/colorblind_default.jpg" alt="colorblind_default" border="0"  style="width: 25vw;
-    display: inline-block;"><img src="https://image.ibb.co/hrsBrk/colorblind_swatchtoggled.jpg" alt="colorblind_swatchtoggled" border="0" style="width: 25vw;
-    display: inline-block;">
+# Contrast / Colorblind Color Picker
+
+***
+
+While the name is rather mundane, this color-picker is capable of providing dynamic feedback on the WCAG 2.0 AA/AAA Contrast compatibility as well as providing insight on how your choices would be perceived by most known forms of colorblindness (8). While there are other accessibility color-pickers available, this is the only one (currently) that provides visual feedback on ranges of AA/AAA accessible values as you are scrubbing through the values.
+
+Here is an example of usage...
+
+![Color-picker with Contrast Filter Toggled](https://image.ibb.co/evxcWk/contrast_rangetoggled.jpg)
